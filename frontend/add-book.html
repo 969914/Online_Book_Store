@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Add Book | Online Bookstore</title>
+  <link rel="stylesheet" href="css/add-book.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>➕ Add New Book</h1>
+
+    <form id="addBookForm">
+      <label>Title:</label>
+      <input type="text" id="title" required>
+
+      <label>Author:</label>
+      <input type="text" id="author" required>
+
+      <label>Price:</label>
+      <input type="number" id="price" step="0.01" required>
+
+      <label>Cover Image URL (optional):</label>
+      <input type="url" id="cover_url" placeholder="https://...">
+
+      <label>Description:</label>
+      <textarea id="description" rows="3"></textarea>
+
+      <button type="submit">Add Book</button>
+    </form>
+
+    <p id="message"></p>
+      <p><a href="index.html">⬅️ Back to Home</a></p>
+  </div>
+
+  <script src="js/addbook.js"></script>
+</body>
+</html>
